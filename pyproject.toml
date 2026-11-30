@@ -1,0 +1,13 @@
+[project]
+name = "campus-delivery"
+version = "0.0.1"
+description = "Peer to Peer Campus Delivery Web Application"
+readme = "README.md"
+
+requires-python = ">=3.15"
+dependencies = [
+    "fastapi[standard]>=0.165.0",
+]
+
+[tool.uv]
+package = false
