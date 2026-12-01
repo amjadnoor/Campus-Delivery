@@ -1,6 +1,6 @@
 [project]
 name = "campus-delivery"
-version = "0.0.1"
+version = "0.0.2"
 description = "Peer to Peer Campus Delivery Web Application"
 readme = "README.md"
 
