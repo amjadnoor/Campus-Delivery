@@ -13,3 +13,10 @@ h1, h2, h3, h4, .font-display {
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
 }
+.hero-mesh {
+    background-color: #1e1b4b;
+    background-image:
+        radial-gradient(at 15% 20%, rgba(99, 102, 241, 0.35) 0px, transparent 50%),
+        radial-gradient(at 85% 30%, rgba(249, 115, 22, 0.25) 0px, transparent 50%),
+        radial-gradient(at 50% 90%, rgba(16, 185, 129, 0.2) 0px, transparent 50%);
+}

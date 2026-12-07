@@ -1,0 +1,40 @@
+{
+  "orders": [
+    {
+      "id": 1,
+      "name": "Md Amjad Noor",
+      "image": "amjad.jpeg",
+      "source": "Canteen",
+      "destination": "Boys Hostel BH-1",
+      "location": "Room 5",
+      "tip": 10,
+      "item": "2x Cheese Maggi, 1x Cold Coffee"
+    },
+    {
+      "id": 2,
+      "name": "Shreya Kumari",
+      "image": "women.avif",
+      "source": "Main Gate",
+      "destination": "Girls Hostel GH-1",
+      "location": "Girls Hostel Gate",
+      "tip": 40,
+      "item": "Prepaid Myntra Parcel"
+    },
+    {
+      "id": 3,
+      "name": "Gagandeep Singh",
+      "image": "man.jpg",
+      "source": "Tuck Shop",
+      "destination": "Block A",
+      "location": "Library",
+      "tip": 25,
+      "item": "Lab Record Printout + Blue Pens"
+    }
+  ],
+
+  "metrics": {
+    "avg_drop_time": 14,
+    "money_earned": "1,48,500",
+    "users": 340
+  }
+}
